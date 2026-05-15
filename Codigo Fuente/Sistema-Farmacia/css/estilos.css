@@ -1,0 +1,43 @@
+body{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100vh;
+}
+.texto{
+	color: white;
+}
+.form-container{
+	background-color: #5286BA;
+	width: 320px;
+	padding: 1rem 10px;
+	display: flex;
+	justify-content: center;
+	border-radius: 10px;
+	border: none;
+}
+
+.form-container form{
+	display: flex;
+	flex-direction: column;
+	width: 70%;
+}
+
+.submit-group{
+	width: 100%;
+	display: flex;
+	justify-content: center;
+	margin: 1rem 0 0 0;
+}
+
+form input[type="submit"]{
+	padding: 5px 10px;
+	width: 50%;
+	cursor: pointer;
+}
+
+form input[type="text"],
+form input[type="password"]{
+	padding: 5px 10px;
+	margin-top: 10px;
+}

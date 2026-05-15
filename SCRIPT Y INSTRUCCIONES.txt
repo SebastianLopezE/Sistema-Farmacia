@@ -1,0 +1,5 @@
+Scripts de BD:
+	Esta se encuentra dentro de la carpeta codigo fuente/proyecto08/bd
+
+INSTRUCCIONES PARA MONTAR BD:
+	para poder importar la bd primero debe de acceder al xampp, este se ecentra llendo a el disco local de tu pc, dentro de este hay una carpeta con el nombre xampp, ya que ingresamos a esta carpeta, hay una aplicacion con el nombre xampp-control, dentro de esta le damamos start a apache y MySQL, dentro de esta misma le picamos en el apartado MySQL donde dice Admin, ahi te dirigira a una pestaña chrome, una ves ingresado al panel phpMySQL en la parte superioir izquierda le damos click a nueva, en este apartado le damos un nombre y crear, ya dentro de esta seleccionas el archivo script bd y le das importar.

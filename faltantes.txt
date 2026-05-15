@@ -1,0 +1,12 @@
+*Codigo Fuente: ✔
+
+*Documentación:
+	-manual tecnico: (documento del análisis de negocio y análisis de requisitos) ✔
+	-manual de usuario (video)  ✔
+
+*Scripts de BD:  ✔
+	Scripts de BD para la creación/inserción/modificación de tablas en la bd; los 		cuales sean necesario ejecutar para montar la BD de manera local en cualquier PC 		donde el sistema se vaya a instalar; es muy importante que incluyan un archivo de 		texto (readme.txt) con las instrucciones del paso a paso para realizar la 		instalación correcta y proporcionar usuarios y contraseñas genéricos;(en caso 		necesario) para ingresar al sistema.
+
+*Interfaces de Usuario: ✔
+
+*Set up-Instalador:
